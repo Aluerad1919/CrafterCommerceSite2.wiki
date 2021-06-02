@@ -1,0 +1,4 @@
+ On the Site home all latest products will be displayed in their respective categories. As of now all items are displayed in the order of their id numbers in their respective category. While this works as of now with a dramatic user activity this home page will become to large. As part of the polishing of the page what is shown will be reduced to showing only last 6 items per category posted / updated to site. 
+ A stretch goal with polishing would to to display the latest 6 items posted regardless of category. 
+
+ Every item posted and shown on the homepage includes the primary image along with Title, creator, and price. With creation of Comments a rating and comment count will be added. The Creator name is an tag that will lead to that creator's Store Front page. While The items title will lead directly to a page dedicated to the item itself. 
