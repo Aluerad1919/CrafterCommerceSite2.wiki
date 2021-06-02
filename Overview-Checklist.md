@@ -3,7 +3,7 @@ This is intended to be a multi-vendor e-commerce site. It is themed around hobby
 
 Stage 1:
 * Raw working pages: 
-1. Home 
+1. Home
 2. Account Creation 
 3. Store Front 
 4. Category
